@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Expense Details</h2>
+
+<div class="card">
+    <table>
+        <tr>
+            <th>Date</th>
+            <th>Saman</th>
+            <th>Kharcha (Rs.)</th>
+            <th>Category</th>
+        </tr>
+        {% for e in expenses %}
+        <tr>
+            <td>{{ e[4] }}</td>
+            <td>{{ e[1] }}</td>
+            <td>Rs. {{ e[2] }}</td>
+            <td>{{ e[3] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+
+{% endblock %}

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>Expense Update Karo</h2>
+    <p>Title: <strong>{{ expense[1] }}</strong></p>
+    <form method="POST">
+        <label>Naya Amount (Rs.):</label>
+        <input type="number" name="amount" step="0.01" value="{{ expense[2] }}" required>
+        <br>
+        <button type="submit" class="btn btn-green">Update</button>
+        <a href="/" class="btn btn-blue">Cancel</a>
+    </form>
+</div>
+
+{% endblock %}

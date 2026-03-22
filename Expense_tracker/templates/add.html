@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h2>Naya Expense Add Karo</h2>
+    <form method="POST">
+        <label>Title:</label>
+        <input type="text" name="title" placeholder="e.g. Dinner" required>
+
+        <label>Amount (Rs.):</label>
+        <input type="number" name="amount" step="0.01" placeholder="e.g. 250" required>
+
+        <label>Category:</label>
+        <select name="category">
+            <option value="food">Food</option>
+            <option value="travel">Travel</option>
+            <option value="bills">Bills</option>
+            <option value="shopping">Shopping</option>
+            <option value="other">Other</option>
+        </select>
+        <br>
+        <button type="submit" class="btn btn-green">Add Expense</button>
+        <a href="/" class="btn btn-blue">Cancel</a>
+    </form>
+</div>
+
+{% endblock %}
